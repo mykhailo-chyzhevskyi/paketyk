@@ -1,0 +1,3 @@
+49b67a63865df7bddb4c34db7084ac878df38fd8a2e9f903cf80e8c3f65ca8ea  Paketyk-Linux.zip
+6bd6d378a4e936c86dad0f25dbeef33723f717599617a6465f3bae91f1bdef31  Paketyk-Windows.zip
+7bce41b492cea85a7211622e55c81099d4bd596ef93733b01ab3cc491bca01d2  Paketyk.apk

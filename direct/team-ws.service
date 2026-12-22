@@ -1,0 +1,24 @@
+[Unit]
+Description=Paketyk authenticated chat gateway
+After=network.target paketyk.service
+Requires=paketyk.service
+
+[Service]
+User=paketyk
+Group=paketyk
+Environment=PAKETYK_DB=/var/lib/paketyk/team.sqlite
+Environment=PAKETYK_SOCKET=/run/paketyk/core.sock
+ExecStart=/opt/paketyk-ws/env/bin/python -B /opt/paketyk-ws/team.py
+Restart=on-failure
+PrivateTmp=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ReadWritePaths=/var/lib/paketyk
+ProtectHome=yes
+UMask=0077
+RestrictAddressFamilies=AF_INET AF_UNIX
+MemoryMax=128M
+TasksMax=16
+
+[Install]
+WantedBy=multi-user.target

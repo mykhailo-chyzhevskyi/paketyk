@@ -1,0 +1,5 @@
+[Unit]
+Description=Renew Paketyk IP certificate
+[Service]
+Type=oneshot
+ExecStart=/opt/paketyk-ws/env/bin/certbot renew -q --cert-name 9.205.250.199 --deploy-hook "systemctl reload nginx"
