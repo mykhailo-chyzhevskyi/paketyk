@@ -1,6 +1,6 @@
-##ENG
+### Task for team 6:
 
-#Task for team 6:
+## ENG
 
 Name: Advanced server-based chatting suite
 
@@ -33,7 +33,8 @@ sets the recipient name and/or IP address in its message and server routes
 this message only to the dedicated client instead of every client (like in
 group chat).
 
-##UKR
+## UKR
+
 Назва: Просунутий серверний набір для чату (Advanced server-based chatting suite)
 
 Тип: Клієнт-серверний месенджер, IP-мережа
