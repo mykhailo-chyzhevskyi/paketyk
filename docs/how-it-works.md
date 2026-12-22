@@ -8,16 +8,16 @@
 
 ## Основні файли
 
-| Файл | Роль |
-|---|---|
-| chat/src/protocol.c, protocol.h | encode(), decode(), типи атомів і межі полів |
-| chat/src/chat.c | Реєстрація, socket(), poll(), накопичення даних у read_peer(), маршрутизація route_message(), черга відправлення |
-| chat/src/team.c | Unix-сокет і team_save(), збереження репліки до розсилки |
-| direct/team.py | authenticate(), rows(), commands(), stream(), WebSocket і SQLite, авторизація/історія/видалення |
-| direct/gateway.py | Спільні функції packet(), atom(), read_frame() для бінарних кадрів |
-| direct/ui.py, style.css | Python-інтерфейс Brython, список чатів, теми й стан з'єднання |
-| direct/pack.py, build.ps1 | Пакування клієнтів |
-| direct/Main.java, Desktop.cs | Android WebView і Windows WebView2 |
+| Файл                                | Роль                                                                                                                     |
+| ------------------------------------| -------------------------------------------------------------------------------------------------------------------------|
+| `chat/src/protocol.c`, `protocol.h` | Функції `encode()`, `decode()`, типи атомів і перевірка меж полів                                                        |
+| `chat/src/chat.c`                   | Реєстрація, `socket()`, `poll()`, накопичення даних у `read_peer()`, маршрутизація `route_message()`, черга відправлення |
+| `chat/src/team.c`                   | Unix-сокет і `team_save()`, збереження повідомлення в базу перед розсилкою                                               |
+| `direct/team.py`                    | WebSocket-шлюз і SQLite: `authenticate()`, `rows()`, `commands()`, `stream()`, авторизація, історія й видалення          |
+| `direct/gateway.py`                 | Спільні функції `packet()`, `atom()`, `read_frame()` для роботи з бінарними кадрами                                      |
+| `direct/ui.py`, `style.css`         | Інтерфейс на Brython: список чатів, теми оформлення й індикатор стану з'єднання                                          |
+| `direct/pack.py`, `build.ps1`       | Скрипти збірки та пакування клієнтів                                                                                     |
+| `direct/Main.java`, `Desktop.cs   ` | Нативні обгортки для Android (WebView) і Windows (WebView2)                                                              |
 
 ## Шлях повідомлення
 
